@@ -12,6 +12,15 @@
 
 ###GitHub:###
 * Setting .gitignore File for Visual Studio: <https://github.com/github/gitignore/blob/master/VisualStudio.gitignore>
+* Understanding Git Branching: <http://stackoverflow.com/questions/1838873/visualizing-branch-topology-in-git/34467298>
+
+###Software & Workstation Setup:###
+* Chocolatey: <https://chocolatey.org/install>
+* ConEmu: <http://conemu.github.io/>
+* PoshGit: <https://github.com/dahlbyk/posh-git>
+* Setting Remote Execution Policy (for Chocolatey/ConEmu): <https://msdn.microsoft.com/powershell/reference/5.1/microsoft.powershell.security/Set-ExecutionPolicy>
+* Visual Studio: <https://www.visualstudio.com/downloads/>
+* Xamarin for Visual Studio: <https://www.xamarin.com/visual-studio>
 
 ###Xamarin for Visual Studio:###
 * Portable Class Libraries (PCLs): <https://developer.xamarin.com/guides/cross-platform/application_fundamentals/pcl/introduction_to_portable_class_libraries/>
