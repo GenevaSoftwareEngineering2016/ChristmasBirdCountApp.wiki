@@ -23,14 +23,22 @@
 * Secure Passwords: <http://security.stackexchange.com/questions/211/how-to-securely-hash-passwords?newreg=aa2076cd83ed426b96b5164ecc59b15e>
 * Password Hash and Salt in C#: <http://stackoverflow.com/questions/2138429/hash-and-salt-passwords-in-c-sharp
 
-###Working with Xamarin Form Objects:###
-* Spinner Objects: <https://developer.xamarin.com/guides/android/user_interface/spinner/>
-* Dynamically Setting Spinner Objects: <http://stackoverflow.com/questions/19165260/create-android-spinner-dynamically-in-xamarin>
-* Capturing User Input (Text Fields): <https://developer.xamarin.com/recipes/android/controls/edittext/capture_user_input_text/>
-
 ###In-App Email Functionality:###
-*
+* MailKit Library: <https://github.com/jstedfast/MailKit>
+* Send Email Using MailKit (Implemented): <http://stackoverflow.com/questions/33496290/how-to-send-email-by-using-mailkit?rq=1>
+* Send Email Using Built-In Email Client & User Email Account (Not implemented): <https://developer.xamarin.com/recipes/android/networking/email/send_an_email/>
+* Additional Email-Sending Research: <https://forums.xamarin.com/discussion/19756/send-email-from-shared-code-in-xamarin-forms>
+* Additional Email-Sending Research: <https://forums.xamarin.com/discussion/comment/184222/#Comment_184222>
 
 ###In-App Email Attachments & Mailkit/Mimekit:###
 *
 
+###In-App Search Functionality:###
+* Advanced Search Bar (Not implemented): <https://blog.xamarin.com/android-tips-hello-toolbar-goodbye-action-bar/>
+* Advanced Search Bar (Not implemented):  <https://blog.xamarin.com/android-tips-hello-material-design-v7-appcompat/>
+* Creating Search Interface (Not implemented):  <https://developer.android.com/guide/topics/search/search-dialog.html>
+
+###Working with Xamarin.Android Form Objects:###
+* Spinner Objects: <https://developer.xamarin.com/guides/android/user_interface/spinner/>
+* Dynamically Setting Spinner Objects: <http://stackoverflow.com/questions/19165260/create-android-spinner-dynamically-in-xamarin>
+* Capturing User Input (Text Fields): <https://developer.xamarin.com/recipes/android/controls/edittext/capture_user_input_text/>
