@@ -1,4 +1,3 @@
-# Team Members
 ##As of the 2016-2017 academic year, the current members of the Geneva College Senior Software Project - _ChristmasBirdCountApp_ Team are:##
 * Joel Mason (Professor)
 * Nick Aldrich
