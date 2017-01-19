@@ -6,13 +6,16 @@
 * App Quality Guidelines: <https://developer.android.com/distribute/essentials/quality/core.html>
 
 ### AppVeyor:###
-*
+* AppVeyor Integration Overview: <http://www.hanselman.com/blog/AppVeyorAGoodContinuousIntegrationSystemIsAJoyToBehold.aspx>
+* AppVeyor Team Creation: <https://www.appveyor.com/docs/team-setup/>
+* AppVeyor Build Notifications for Slack: <https://www.appveyor.com/docs/notifications/#slack>
 
 ###GitHub:###
-*
+* Setting .gitignore File for Visual Studio: <https://github.com/github/gitignore/blob/master/VisualStudio.gitignore>
 
 ###Xamarin for Visual Studio:###
-*
+* Portable Class Libraries (PCLs): <https://developer.xamarin.com/guides/cross-platform/application_fundamentals/pcl/introduction_to_portable_class_libraries/>
+* Linker Errors: <http://stackoverflow.com/questions/28424308/the-linkassemblies-task-failed-unexpectedly/28929770#28929770>
 
 ----------------------------------------------------------------------------------
 ##App Specific Resources##
@@ -20,9 +23,14 @@
 * Secure Passwords: <http://security.stackexchange.com/questions/211/how-to-securely-hash-passwords?newreg=aa2076cd83ed426b96b5164ecc59b15e>
 * Password Hash and Salt in C#: <http://stackoverflow.com/questions/2138429/hash-and-salt-passwords-in-c-sharp
 
+###Working with Xamarin Form Objects:###
+* Spinner Objects: <https://developer.xamarin.com/guides/android/user_interface/spinner/>
+* Dynamically Setting Spinner Objects: <http://stackoverflow.com/questions/19165260/create-android-spinner-dynamically-in-xamarin>
+* Capturing User Input (Text Fields): <https://developer.xamarin.com/recipes/android/controls/edittext/capture_user_input_text/>
+
 ###In-App Email Functionality:###
 *
 
-###Email Attachments & Mailkit/Mimekit:###
+###In-App Email Attachments & Mailkit/Mimekit:###
 *
 
