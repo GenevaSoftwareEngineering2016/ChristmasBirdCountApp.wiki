@@ -67,6 +67,7 @@
 * Creating Search Interface (Not implemented):  <https://developer.android.com/guide/topics/search/search-dialog.html>
 
 ###Working with Xamarin.Android Form Objects:###
-* Spinner Objects: <https://developer.xamarin.com/guides/android/user_interface/spinner/>
-* Dynamically Setting Spinner Objects: <http://stackoverflow.com/questions/19165260/create-android-spinner-dynamically-in-xamarin>
 * Capturing User Input (Text Fields): <https://developer.xamarin.com/recipes/android/controls/edittext/capture_user_input_text/>
+* Lock Screen Orientation: <https://forums.xamarin.com/discussion/7581/how-to-lock-the-screen-by-manifest-no-rotation>
+* Spinner Objects: <https://developer.xamarin.com/guides/android/user_interface/spinner/>
+* Spinner Objects - Set Dynamically: <http://stackoverflow.com/questions/19165260/create-android-spinner-dynamically-in-xamarin>
