@@ -5,10 +5,22 @@
 * Android App Activity Lifecycle: <https://developer.android.com/reference/android/app/Activity.html>
 * App Quality Guidelines: <https://developer.android.com/distribute/essentials/quality/core.html>
 
+####Android App Publishing:####
+* App Content Ratings Guide: <https://support.google.com/googleplay/android-developer/answer/188189>
+* App Launch Checklist: <https://developer.android.com/distribute/tools/launch-checklist.html>
+* App Publishing Guidelines: <https://developer.android.com/distribute/googleplay/start.html>
+* Manually Create App APK Signing KeyStore: <http://stackoverflow.com/questions/3997748/how-can-i-create-a-keystore>
+* Uploading Apps to Google Play Store: <https://support.google.com/googleplay/android-developer/answer/113469?hl=en>
+* Xamarin.Android App Publishing Guide: <https://developer.xamarin.com/guides/android/deployment,_testing,_and_metrics/publishing_an_application/part_1_-_preparing_an_application_for_release/>
+
 ### AppVeyor:###
 * AppVeyor Integration Overview: <http://www.hanselman.com/blog/AppVeyorAGoodContinuousIntegrationSystemIsAJoyToBehold.aspx>
 * AppVeyor Team Creation: <https://www.appveyor.com/docs/team-setup/>
 * AppVeyor Build Notifications for Slack: <https://www.appveyor.com/docs/notifications/#slack>
+* Create Signed APK Automatically with Build: <https://www.appveyor.com/blog/2016/11/22/create-signed-aligned-xamarin-apk/>
+* Example of Automatic APK Creation: https://github.com/ceddlyburge/create-signed-zipaligned-xamarin-apk-on-appveyor/blob/master/appveyor.yml>
+* Publishing Artifacts (APKs): <https://www.appveyor.com/docs/deployment/github/#usage-scenarios>
+* Release Version Build Failed Error: <https://forums.xamarin.com/discussion/comment/102548/#Comment_102548>
 
 ###GitHub:###
 * Setting .gitignore File for Visual Studio: <https://github.com/github/gitignore/blob/master/VisualStudio.gitignore>
@@ -23,8 +35,8 @@
 * Xamarin for Visual Studio: <https://www.xamarin.com/visual-studio>
 
 ###Xamarin for Visual Studio:###
-* Portable Class Libraries (PCLs): <https://developer.xamarin.com/guides/cross-platform/application_fundamentals/pcl/introduction_to_portable_class_libraries/>
 * Linker Errors: <http://stackoverflow.com/questions/28424308/the-linkassemblies-task-failed-unexpectedly/28929770#28929770>
+* Portable Class Libraries (PCLs): <https://developer.xamarin.com/guides/cross-platform/application_fundamentals/pcl/introduction_to_portable_class_libraries/>
 
 ----------------------------------------------------------------------------------
 ##App Specific Resources##
