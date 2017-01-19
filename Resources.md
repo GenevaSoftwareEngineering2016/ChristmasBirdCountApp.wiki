@@ -23,6 +23,12 @@
 * Secure Passwords: <http://security.stackexchange.com/questions/211/how-to-securely-hash-passwords?newreg=aa2076cd83ed426b96b5164ecc59b15e>
 * Password Hash and Salt in C#: <http://stackoverflow.com/questions/2138429/hash-and-salt-passwords-in-c-sharp
 
+###CSV File Creation/Reading/Writing:###
+* Create CSV File Using C#: <http://stackoverflow.com/questions/3532162/create-a-csv-file-in-c-sharp>
+* Create CSV File Using C#: <https://social.msdn.microsoft.com/Forums/vstudio/en-US/80fa29cf-a56f-45c4-8694-13db45627f99/how-to-create-a-csv-file-in-c-?forum=netfxbcl>
+* Reading CSV File Using C#: <http://stackoverflow.com/questions/5282999/reading-csv-file-and-storing-values-into-an-array>
+* Saving Files to File System: <https://developer.xamarin.com/recipes/ios/general/file_system/save_documents/>
+
 ###In-App Email Functionality:###
 * MailKit Library: <https://github.com/jstedfast/MailKit>
 * Send Email Using MailKit (Implemented): <http://stackoverflow.com/questions/33496290/how-to-send-email-by-using-mailkit?rq=1>
@@ -31,7 +37,8 @@
 * Additional Email-Sending Research: <https://forums.xamarin.com/discussion/comment/184222/#Comment_184222>
 
 ###In-App Email Attachments & Mailkit/Mimekit:###
-*
+* Creating Attachments: <http://www.mimekit.net/docs/html/CreatingMessages.htm#CreateMessageWithAttachments>
+* Removing Attachments (Not implemented): <http://stackoverflow.com/questions/24170852/strip-attachments-from-emails-using-mailkit-mimekit>
 
 ###In-App Search Functionality:###
 * Advanced Search Bar (Not implemented): <https://blog.xamarin.com/android-tips-hello-toolbar-goodbye-action-bar/>
