@@ -71,7 +71,8 @@
 * Lock Screen Orientation: <https://forums.xamarin.com/discussion/7581/how-to-lock-the-screen-by-manifest-no-rotation>
 * Spinner Objects: <https://developer.xamarin.com/guides/android/user_interface/spinner/>
 * Spinner Objects - Set Dynamically: <http://stackoverflow.com/questions/19165260/create-android-spinner-dynamically-in-xamarin>
-* Radio Buttons - <https://developer.xamarin.com/guides/android/user_interface/form_elements/radiobutton/>
+* Radio Buttons: <https://developer.xamarin.com/guides/android/user_interface/form_elements/radiobutton/>
+* Radio Groups: <https://forums.xamarin.com/discussion/6809/get-selected-radiobutton-from-radiogroup>
 * Aligning Text Fields and Buttons Side-By-Side: <http://stackoverflow.com/questions/13151366/how-to-place-button-inside-of-edit-text>
 * Aligning Text Fields and Buttons Side-By-Side: <http://stackoverflow.com/questions/6273452/how-to-put-an-edittext-and-button-next-to-each-other>
 * Making Transparent Icons/Objects: <http://stackoverflow.com/questions/26161811/xamarin-android-layout-transparent-background-of-row-item>
